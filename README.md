@@ -30,8 +30,8 @@ I specialize in frontend, backend, and cloud infrastructure with a focus on perf
 ---
 
 ## 📊 GitHub Stats  
-
-
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mophatmoloko&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mophatmoloko&layout=compact&theme=radical)
 
 ---
 
